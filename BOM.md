@@ -6,7 +6,7 @@
 - **Mikrokontroler:** 1x Arduino Nano V3 *(docelowo w planach: ESP32)*
 - **Przyciski:** przełącznik/przyciski sterowania napędem **Nissan X-Trail T30 (przedlift)**
 - **Separacja galwaniczna:** 2x transoptor **PC817**
-- **Rezystory:** 1x **2,2 kΩ**, 1x **10 kΩ** *(do doprecyzowania na schemacie: rezystory ograniczające prąd LED w PC817 oraz podciągające/rozładowujące bramkę MOSFET-a)*
+- **Rezystory:** **1x220Ω** 1x **2,2 kΩ**, 2x **10 kΩ** *(do doprecyzowania na schemacie: rezystory ograniczające prąd LED w PC817 oraz podciągające/rozładowujące bramkę MOSFET-a)*
 
 ### Stopień wykonawczy i ochrona
 - **Klucz mocy** tranzystor MOSFET logic-level **IRLZ44N** (lub inny dobrany pod prąd cewki i napięcie sterowania)
