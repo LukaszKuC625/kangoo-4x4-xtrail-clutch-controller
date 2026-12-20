@@ -1,6 +1,13 @@
 # kangoo-4x4-xtrail-clutch-controller
 Sterownik elektromagnetycznego sprzęgła X-Trail T30 do Renault Kangoo 4x4 / Electromagnetic clutch controller (X-Trail T30) for Kangoo 4x4. Controlador de embrague electromagnético (X-Trail T30) para Kangoo 4x4.
 
+## O projekcie / About / Acerca del proyecto
+
+- **PL:** Automat do sprzęgła elektromagnetycznego tylnego dyferencjału z Nissana X-Trail T30 zaadaptowanego do Renault Kangoo. Steruje napędem według prędkości, żeby nie trzeba było pamiętać o ręcznym rozpinaniu mostu.
+- **EN:** Automatic controller for the Nissan X-Trail T30 electromagnetic rear differential clutch adapted to a Renault Kangoo. It manages engagement by speed so you don't have to remember to disengage it manually.
+- **ES:** Controlador automático para el embrague electromagnético del diferencial trasero de un Nissan X-Trail T30 adaptado a un Renault Kangoo. Regula el acoplamiento según la velocidad para no tener que acordarse de desconectarlo a mano.
+
+
 # disclaimer
 
 ## Disclaimer / Aviso legal / Klauzula odpowiedzialności
